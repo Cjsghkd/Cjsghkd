@@ -20,7 +20,7 @@
 | Data & Network | Retrofit · OkHttp · DataStore · Firebase |
 | Build & Collaboration | Gradle · Git · Gitea |
 
-## Open Source
+## Open Source Project
 
 | 프로젝트 | 병합된 기여 |
 | --- | --- |
